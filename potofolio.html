@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calista Yosephin Panjaitan</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --text: #111827;
+      --sub: #6b7280;
+      --card: #ffffff;
+      --border: #e5e7eb;
+      --primary: #1e40af;
+    }
+
+    .dark {
+      --bg: #0f172a;
+      --text: #f1f5f9;
+      --sub: #94a3b8;
+      --card: #1e293b;
+      --border: #334155;
+      --primary: #3b82f6;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui;
+    }
+
+    .wrap { max-width: 1000px; margin: auto; padding: 24px; }
+
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+
+    h1 { margin: 0; font-size: 2.3rem; color: var(--primary); }
+    nav a { text-decoration:none; margin-left:20px; color:var(--sub); font-weight:500; }
+
+    .toggle-btn {
+      cursor: pointer;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      font-size: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-top: 16px;
+    }
+
+    .skill-group { margin-bottom: 16px; }
+    .skills { display:flex; flex-wrap:wrap; gap:10px }
+    .skill {
+      background: #eef2f6;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      font-weight:500;
+      color:#1f2937;
+    }
+    .dark .skill { background: #1e293b; color: #e2e8f0; }
+
+    .project-section { margin-top: 40px; }
+    .project-item {
+      display: flex;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 30px;
+      gap: 20px;
+    }
+
+    .project-item img {
+      width: 55%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+      height: 260px;
+    }
+
+    .project-info { width: 45%; }
+    .project-info h4 { margin-top: 0; font-size: 1.4rem; }
+    .project-info p { color: var(--sub); font-size: 0.95rem; margin-bottom: 16px; }
+
+    .btn-case {
+      background: var(--primary);
+      padding: 10px 16px;
+      border-radius: 8px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--primary);
+    }
+
+    @media(max-width: 750px) {
+      .project-item { flex-direction: column; }
+      .project-item img, .project-info { width: 100%; }
+    }
+
+    form input, form textarea {
+      width: 100%; padding: 10px; margin-top: 8px;
+      border-radius: 6px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text);
+    }
+
+    textarea { height: 120px; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 16px;
+      border-radius: 6px;
+      border: 1px solid var(--primary);
+      background: var(--primary);
+      color: white; text-decoration: none;
+    }
+
+    footer {
+      text-align:center; padding:20px; margin-top:40px;
+      border-top:1px solid var(--border); color:var(--sub);
+    }
+
+    /* CONTACT STYLE */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .contact-item i {
+      font-size: 18px;
+      color: var(--primary);
+      width: 22px;
+      text-align: center;
+    }
+    @media(max-width: 700px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+
+  </style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <header>
+    <div>
+      <h1>Calista Yosephin Panjaitan</h1>
+      <div style="font-size:13px; color:var(--sub); margin-top:4px;">
+        IT Student • Web Developer • IoT • Cloud • Machine Learning
+      </div>
+    </div>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="toggle-btn" onclick="toggleDark()">🌓 Mode</button>
+  </header>
+
+  <section class="card" style="margin-top:30px;">
+    <h2>Halo, saya Calista 👋</h2>
+    <p>
+      Mahasiswa Teknik Komputer dengan fokus pada Web Development, IoT,
+      Cloud Computing, dan Machine Learning. Saya terbiasa membangun sistem
+      yang menggabungkan perangkat keras, backend, dan model AI.
+    </p>
+  </section>
+
+  <section id="about">
+    <h3>About</h3>
+    <div class="card">
+      <p>
+        Saya seorang mahasiswa yang aktif di bidang teknologi dan organisasi kampus.
+        Saat ini saya sedang mengembangkan proyek IoT, aplikasi web, serta model deep learning.
+        Tujuan karier saya adalah menjadi seorang engineer yang menguasai software–hardware
+        integration dan solusi berbasis cloud.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h3>Skills</h3>
+    <div class="card">
+
+      <div class="skill-group">
+        <strong>Programming Languages</strong>
+        <div class="skills">
+          <div class="skill">Python</div>
+          <div class="skill">C</div>
+          <div class="skill">C#</div>
+          <div class="skill">PHP</div>
+          <div class="skill">JavaScript</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <strong>Frameworks</strong>
+        <div class="skills">
+          <div class="skill">Laravel</div>
+          <div class="skill">Flask</div>
+          <div class="skill">Flutter</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <strong>Tools</strong>
+        <div class="skills">
+          <div class="skill">Docker</div>
+          <div class="skill">Kubernetes</div>
+          <div class="skill">OpenTofu</div>
+          <div class="skill">VS Code</div>
+          <div class="skill">Cisco Packet Tracer</div>
+          <div class="skill">SSMS</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <strong>Operating Systems</strong>
+        <div class="skills">
+          <div class="skill">Ubuntu</div>
+          <div class="skill">CentOS</div>
+          <div class="skill">Kali Linux</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <strong>Soft Skills</strong>
+        <div class="skills">
+          <div class="skill">Leadership</div>
+          <div class="skill">Problem Solving</div>
+          <div class="skill">Teamwork</div>
+          <div class="skill">Public Speaking</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <h3>Experience & Achievements</h3>
+    <div class="card">
+      <ul>
+        <li>Staff / Pengurus organisasi kampus (2023–2024)</li>
+        <li>Mengerjakan proyek IoT & web untuk kegiatan kampus</li>
+        <li>Peserta HCIA Cloud, Storage, dan Datacom (Huawei)</li>
+        <li>Pengembang proyek Machine Learning untuk klasifikasi cabai</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="project-section">
+  <h3>Projects</h3>
+
+  <!-- PROJECT 1 -->
+  <div class="card">
+    <h4>Website of Batak Toba Funeral Traditions – Web Development</h4>
+    <p>
+      Developed an informative website showcasing Batak Toba funeral traditions and cultural values.
+      Implemented core functionalities using native PHP, HTML, CSS, and MySQL without any frameworks.
+    </p>
+  </div>
+
+  <!-- PROJECT 2 -->
+  <div class="card">
+    <h4>Visitor Counter System using Arduino (Embedded System)</h4>
+    <p><strong>Jan 2024 - Jul 2024</strong></p>
+    <p>
+      Designed and implemented an automated visitor counting system using Arduino Uno, ultrasonic sensors, 
+      and an LCD display for real-time monitoring. Integrated LEDs, buzzer, and servo motor to enhance 
+      functionality, accuracy, and user feedback in public facilities.
+    </p>
+  </div>
+
+  <!-- PROJECT 3 -->
+  <div class="card">
+    <h4>Middleware RPC (Remote Procedure Call) Implementation – Distributed System</h4>
+    <p><strong>Oct 2024 - Dec 2024</strong></p>
+    <p>
+      Designed and implemented a prototype demonstrating client–server communication using RPC middleware.
+      Analyzed gRPC, Java RMI, and Apache Thrift to compare modern RPC frameworks, and evaluated their 
+      performance and interoperability against REST API and Message Queue technologies.
+    </p>
+  </div>
+
+  <!-- PROJECT 4 -->
+  <div class="card">
+    <h4>eFeeder: IoT-Based Automatic Livestock Feeder with Telegram Control – IoT</h4>
+    <p>
+      Developed an IoT-based automatic livestock feeder controlled via Telegram for automated and manual feeding.
+      Implemented real-time feed monitoring using ultrasonic sensors and automated notification alerts. 
+      Integrated ESP32, DC motor, relay, and solar panel for efficient system operation, with HTTP-based 
+      communication between ESP32 and Telegram Bot API.
+    </p>
+  </div>
+
+  <!-- PROJECT 5 -->
+  <div class="card">
+    <h4>Automated Chili Classification and Production Estimation Using Deep Learning – IoT</h4>
+    <p>
+      Designed an IoT-based system using Raspberry Pi and PiCamera for automated chili image collection.
+      Trained a TensorFlow-based deep learning model with OpenCV preprocessing to classify chili maturity 
+      levels and estimate production yield.
+    </p>
+  </div>
+
+</section>
+
+  <!-- CONTACT BARU (SUDAH 2 KOLOM + IKON) -->
+  <section id="contact">
+    <h3>Contact</h3>
+
+    <div class="card" style="padding: 30px;">
+
+      <div class="contact-grid">
+
+        <!-- KIRI -->
+        <div>
+          <div class="contact-item">
+            <i class="fa-solid fa-user"></i> 
+            <strong>Calista Yosephin Panjaitan</strong>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            085761075932
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            calistapanjaitan940@gmail.com
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            Medan, North Sumatra, Indonesia
+          </div>
+        </div>
+
+        <!-- KANAN -->
+        <div>
+          <div class="contact-item">
+            <i class="fa-brands fa-linkedin"></i>
+            <a href="https://www.linkedin.com/in/calista-panjaitan-38a141387"
+              style="color:var(--text); text-decoration:none;">
+              linkedin.com/in/calista-panjaitan-38a141387
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-brands fa-github"></i>
+            <a href="https://github.com/CalistaPanjaitan"
+              style="color:var(--text); text-decoration:none;">
+              github.com/CalistaPanjaitan
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Calista — 
+    <a href="https://github.com/CalistaPanjaitan" style="color:var(--sub)">GitHub</a> |
+    <a href="https://linkedin.com/in/calista-panjaitan-38a141387" style="color:var(--sub)">LinkedIn</a>
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById("year").innerText = new Date().getFullYear();
+  function toggleDark() { document.body.classList.toggle("dark"); }
+</script>
+
+</body>
+</html>
